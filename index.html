@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spice Garden | Restaurant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navigation -->
+<header>
+    <nav class="navbar">
+        <h2 class="logo">🍽 Spice Garden</h2>
+
+        <div class="menu-toggle" id="menuToggle">☰</div>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- Home Section -->
+<section id="home" class="hero">
+    <div class="hero-content">
+        <h1>Welcome to Spice Garden</h1>
+        <h2>Delicious Food, Beautiful Moments!</h2>
+        <p>
+            Experience the taste of fresh ingredients,
+            delicious recipes and unforgettable dining.
+        </p>
+        <a href="#menu" class="btn">Order Now</a>
+    </div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="about section">
+    <h2 class="section-title">About Us</h2>
+
+    <div class="about-container">
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=900"
+             alt="Restaurant interior">
+
+        <div class="about-text">
+            <h3>Our Story</h3>
+            <p>
+                Welcome to Spice Garden, where delicious food
+                meets a wonderful dining experience.
+                We started our journey with a passion for
+                cooking and serving fresh, tasty meals.
+            </p>
+            <p>
+                Our restaurant offers a variety of dishes
+                prepared with fresh ingredients, love and care.
+                We believe that every meal should create
+                a beautiful memory.
+            </p>
+            <h3>Opening Hours</h3>
+            <p>Monday - Sunday: 10:00 AM - 11:00 PM</p>
+            <p>Location: Pune, Maharashtra, India</p>
+        </div>
+    </div>
+</section>
+
+<!-- Menu Section -->
+<section id="menu" class="menu section">
+    <h2 class="section-title">Our Delicious Menu</h2>
+
+    <div class="category-buttons">
+        <button class="filter-btn active" data-category="all">All</button>
+        <button class="filter-btn" data-category="starters">Starters</button>
+        <button class="filter-btn" data-category="main">Main Course</button>
+        <button class="filter-btn" data-category="pizza">Pizza</button>
+        <button class="filter-btn" data-category="drinks">Drinks</button>
+        <button class="filter-btn" data-category="desserts">Desserts</button>
+    </div>
+
+    <div class="menu-container">
+
+        <div class="food-card" data-category="starters">
+            <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=600" alt="Samosa">
+            <h3>Veg Samosa</h3>
+            <p>Crispy pastry filled with spiced potatoes.</p>
+            <h4>₹80</h4>
+            <button onclick="orderFood('Veg Samosa')">Order Now</button>
+        </div>
+
+        <div class="food-card" data-category="starters">
+            <img src="https://images.unsplash.com/photo-1529042410759-befb1204b468?w=600" alt="Kebab">
+            <h3>Veg Kebab</h3>
+            <p>Delicious grilled vegetable kebabs.</p>
+            <h4>₹150</h4>
+            <button onclick="orderFood('Veg Kebab')">Order Now</button>
+        </div>
+
+        <div class="food-card" data-category="main">
+            <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=600" alt="Indian Thali">
+            <h3>Indian Thali</h3>
+            <p>A complete meal with rice, roti and curry.</p>
+            <h4>₹250</h4>
+            <button onclick="orderFood('Indian Thali')">Order Now</button>
+        </div>
+
+        <div class="food-card" data-category="main">
+            <img src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=600" alt="Paneer Curry">
+            <h3>Paneer Butter Masala</h3>
+            <p>Soft paneer in rich creamy tomato gravy.</p>
+            <h4>₹220</h4>
+            <button onclick="orderFood('Paneer Butter Masala')">Order Now</button>
+        </div>
+
+        <div class="food-card" data-category="pizza">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600" alt="Pizza">
+            <h3>Cheese Pizza</h3>
+            <p>Classic pizza topped with melted cheese.</p>
+            <h4>₹299</h4>
+            <button onclick="orderFood('Cheese Pizza')">Order Now</button>
+        </div>
+
+        <div class="food-card" data-category="pizza">
+            <img src="https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?w=600" alt="Veg Pizza">
+            <h3>Veg Supreme Pizza</h3>
+            <p>Loaded with fresh vegetables and cheese.</p>
+            <h4>₹349</h4>
+            <button onclick="orderFood('Veg Supreme Pizza')">Order Now</button>
+        </div>
+
+        <div class="food-card" data-category="drinks">
+            <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=600" alt="Fresh Juice">
+            <h3>Fresh Fruit Juice</h3>
+            <p>Refreshing juice made from fresh fruits.</p>
+            <h4>₹100</h4>
+            <button onclick="orderFood('Fresh Fruit Juice')">Order Now</button>
+        </div>
+
+        <div class="food-card" data-category="drinks">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSd58Xx2o2ZR6AMVLBIPmARrpXYmgmNloR4mDTuT7D9WEe9ehME8fJcyFw&s=10" alt="Cold Coffee">
+            <h3>Cold Coffee</h3>
+            <p>Chilled creamy coffee with chocolate.</p>
+            <h4>₹120</h4>
+            <button onclick="orderFood('Cold Coffee')">Order Now</button>
+        </div>
+
+        <div class="food-card" data-category="desserts">
+            <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=600" alt="Ice Cream">
+            <h3>Ice Cream</h3>
+            <p>Sweet and creamy ice cream dessert.</p>
+            <h4>₹90</h4>
+            <button onclick="orderFood('Ice Cream')">Order Now</button>
+        </div>
+
+        <div class="food-card" data-category="desserts">
+            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600" alt="Chocolate Cake">
+            <h3>Chocolate Cake</h3>
+            <p>Rich chocolate cake for sweet lovers.</p>
+            <h4>₹150</h4>
+            <button onclick="orderFood('Chocolate Cake')">Order Now</button>
+        </div>
+
+    </div>
+</section>
+
+<!-- Gallery Section -->
+<section id="gallery" class="gallery section">
+    <h2 class="section-title">Our Gallery</h2>
+
+    <div class="gallery-container">
+        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=700" alt="Restaurant food">
+        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=700" alt="Restaurant dining">
+        <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=700" alt="Fresh food">
+        <img src="https://bodevolvebariatric.com/wp-content/uploads/2026/06/Healthy-Lunch-Ideas-for-Weight-Loss.png" alt="Healthy meal">
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=700" alt="Restaurant interior">
+        <img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?w=700" alt="Fresh ingredients">
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="contact section">
+    <h2 class="section-title">Contact Us</h2>
+
+    <div class="contact-container">
+
+        <div class="contact-info">
+            <h3>Get In Touch</h3>
+            <p>📍 Address: Pune, Maharashtra, India</p>
+            <p>📞 Phone: +91 9876543210</p>
+            <p>✉ Email: info@spicegarden.com</p>
+            <p>🕒 Opening Hours: 10 AM - 11 PM</p>
+        </div>
+
+        <form id="contactForm">
+            <input type="text" id="name"
+                   placeholder="Your Name" required>
+
+            <input type="email" id="email"
+                   placeholder="Your Email" required>
+
+            <input type="text" id="subject"
+                   placeholder="Subject" required>
+
+            <textarea id="message"
+                      placeholder="Your Message"
+                      required></textarea>
+
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <h3>🍽 Spice Garden</h3>
+    <p>Fresh Food | Great Taste | Happy Moments</p>
+    <p>© 2026 Spice Garden. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
